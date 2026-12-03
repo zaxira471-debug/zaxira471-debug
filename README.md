@@ -32,9 +32,13 @@ AI pipelines behind them: image, video and music generation, LLM chat, job queue
 
 ### Projects
 
-| Project | What it is |
-| --- | --- |
-| [**milliytest-bot**](https://github.com/zaxira471-debug/milliytest-bot) | Telegram bot for national certificate exam prep — topic difficulty, top-10 rankings, statistics, study materials and reminders. |
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**AnorX**](https://anorx.uz) | AI content platform — image, video and music generation, AI chat, a Telegram bot and Mini App, a website and an admin panel, with paid plans and its own token billing. | FastAPI · Next.js · PostgreSQL · Redis · Docker |
+| **BookVerse AI** <sub>private</sub> | Books reimagined with AI: chapter-by-chapter reading, scene-by-scene screenplay versions, audio narration and a RAG chat over each book. | FastAPI · SQLAlchemy 2 · pgvector · Alembic |
+| **Kibertron** <sub>private</sub> | Automated trading research system on MetaTrader 5 — signal engine, risk guard, walk-forward backtests and Telegram alerts. | Python · MT5 · pandas |
+| **KiberTayyor** | Cybersecurity learning platform in Uzbek — Linux, networking, Python, web security and pentesting lessons from zero. | HTML · CSS · JavaScript |
+| [**milliytest-bot**](https://github.com/zaxira471-debug/milliytest-bot) | Telegram bot for national certificate exam prep — hardest-topic rankings, statistics with PNG charts, study plans and daily reminders. | aiogram 3 · SQLite · Pillow |
 
 ### Contact
 
